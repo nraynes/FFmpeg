@@ -315,10 +315,13 @@ static const CheckasmTest tests[] = {
         { "fixed_dsp", checkasm_check_fixed_dsp },
         { "float_dsp", checkasm_check_float_dsp },
         { "lls",       checkasm_check_lls },
-#if CONFIG_PIXELUTILS
+    #if CONFIG_PIXELUTILS
         { "pixelutils",checkasm_check_pixelutils },
-#endif
+    #endif
         { "av_tx",     checkasm_check_av_tx, .uninit = checkasm_uninit_tx },
+    #if CONFIG_SAND
+        { "rpi_sand",  checkasm_check_rpi_sand },
+    #endif
 #endif
     { NULL }
     /* NOTE: When adding a new test to this list here, it also needs to be

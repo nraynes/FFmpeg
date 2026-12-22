@@ -9,6 +9,8 @@ NEON-OBJS += aarch64/aes.o                                            \
              aarch64/base64.o                                         \
              aarch64/float_dsp_neon.o                                 \
              aarch64/tx_float_neon.o                                  \
+             aarch64/rpi_sand_neon.o                                  \
+
 
 NEON-OBJS-$(CONFIG_PIXELUTILS) += aarch64/pixelutils_neon.o
 
